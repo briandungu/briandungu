@@ -33,8 +33,9 @@ I like problems where software meets the real world: a payment that must settle 
 | **DevApex Technologies** | My software company: custom software, automation, data and AI, and cloud services for Kenyan organisations | Company website and lead capture | [Live](https://devapextechnologies.netlify.app) · [Code](https://github.com/briandungu/DevApex-Technologies) · [Case study](https://briandungu.github.io/work/devapex/) |
 | **DRIP** | Online store with M-Pesa checkout and order tracking | Spring Boot · MySQL | [Live](https://dripkenya.netlify.app) · [API](https://github.com/briandungu/drip-store-backend) · [Web](https://github.com/briandungu/drip-store-frontend) · [Case study](https://briandungu.github.io/work/drip/) |
 | **HotelLux Karen** | Hotel booking site with a staff dashboard (fictional hotel) | React · Express | [Live](https://hotellux-karen.onrender.com) · [Case study](https://briandungu.github.io/work/hotellux/) |
+| **School Records** | Registers, marks, report cards and fee receipts for a school, in the browser and on the desktop | Spring Boot · JavaFX · PostgreSQL | [Live demo](https://schoolms-demo-2161.onrender.com) · [Case study](https://briandungu.github.io/work/school-records/) |
 
-**Private work**, happy to demo on a call: [ScoutBridge AI](https://briandungu.github.io/work/scoutbridge/) (evidence-based football scouting, in progress) · [CryptoBot](https://briandungu.github.io/work/cryptobot/) (trading research with walk-forward validation) · School Records (desktop school management app)
+**Private work**, happy to demo on a call: [ScoutBridge AI](https://briandungu.github.io/work/scoutbridge/) (evidence-based football scouting, in progress) · [CryptoBot](https://briandungu.github.io/work/cryptobot/) (trading research with walk-forward validation)
 
 <sub>Free hosting: projects on Render sleep when idle, so the first load can take up to a minute.</sub>
 

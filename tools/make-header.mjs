@@ -32,6 +32,7 @@ const projects = [
   ["devapex", "next.js · webgl"],
   ["drip", "e-commerce · m-pesa"],
   ["hotellux", "bookings"],
+  ["school-records", "web + desktop · records"],
 ];
 const pills = ["AI & LLMs", "Full-stack", "Mobile", "Automation", "M-Pesa payments"];
 
